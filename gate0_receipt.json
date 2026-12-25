@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "mem_limit": "2G",
+  "script": "verify.py",
+  "script_sha256": "e321a1a42043f9b33bc1afc82ca4cad8419c9559e0c355683be8701399edbad8",
+  "status": "pass",
+  "stdout_bytes": 298,
+  "stdout_sha256": "2cd11ae07454f6b5e9dbcddb8aba5e7d8be3692e249fde1ee9b032501236faf3",
+  "stdout_tail": "VERIFIED Erdos #61 COMPLETE T_H(4) FOR ALL FINITE GRAPHS: R(3,4)=9 proved | R(4,4;15..17)=640,2,1 verified | total T<18 across ALL orders=912 (new k=8..17=706: k8=[T15:8,T16:116,T17:62], k9=[T16:36,T17:154], k10=[T16:2,T17:148], k11..17=[T17:180]) | embeddings=5988 witnesses=706 | ALL_CHECKS_PASS\n",
+  "stdout_truncated": false,
+  "timeout_seconds": 10.0,
+  "wall_seconds": 6.94
+}
