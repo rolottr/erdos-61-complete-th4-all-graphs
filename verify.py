@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Stdlib-only exact Gate 0 verifier for Erdos Problem #61:
-Complete classification of T_H(4) for ALL finite graphs H with |V(H)| >= 8 (and hence all finite graphs).
+Complete classification of T_H(4) for ALL finite graphs H with |V(H)| >= 8
+(confirming order 8 against EPAD ai1f7e; new for orders 9..17 and >= 18).
 
 Zero external dependencies; Python 3.9+ compatible; exact integer bitmask arithmetic only.
 """
@@ -537,7 +538,7 @@ def main() -> int:
         f"VERIFIED Erdos #61 COMPLETE T_H(4) FOR ALL FINITE GRAPHS: "
         f"R(3,4)=9 proved | R(4,4;15..17)=640,2,1 verified | "
         f"total T<18 across ALL orders={ec['TOTAL_LT18_ALL_ORDERS']} "
-        f"(new k=8..17={ec['TOTAL_LT18_GE8']}: "
+        f"(k=8..17={ec['TOTAL_LT18_GE8']} [k=8 confirmed vs ai1f7e; new k=9..17={ec['TOTAL_LT18_GE8'] - ec['K8_LT18']}]: "
         f"k8=[T15:{ec['K8_T15']},T16:{ec['K8_T16']},T17:{ec['K8_T17']}], "
         f"k9=[T16:{ec['K9_T16']},T17:{ec['K9_T17']}], "
         f"k10=[T16:{ec['K10_T16']},T17:{ec['K10_T17']}], "
